@@ -1,6 +1,6 @@
 sample_id	species	ncbi_organism	voucher	its_a	its_b	trnH_psbA	role	note
-Tanacetopsis_eriobasis	Tanacetopsis eriobasis	Tanacetopsis eriobasis	Oberprieler et al. (2007)	AM774427		AB683372	outgroup	2023 makalesindeki dış grup
-Sclerorhachis_platyrhachis	Sclerorhachis platyrhachis	Sclerorhachis platyrachis	Oberprieler et al. (2007)	AM774426		AB683371	outgroup	2023 makalesindeki dış grup
+Tanacetopsis_eriobasis	Tanacetopsis eriobasis	Tanacetopsis eriobasis	Oberprieler et al. (2007)	AM774427		AB683372	outgroup	outgroup used by Naderifar et al. (2023)
+Sclerorhachis_platyrhachis	Sclerorhachis platyrhachis	Sclerorhachis platyrachis	Oberprieler et al. (2007)	AM774426		AB683371	outgroup	outgroup used by Naderifar et al. (2023)
 T_abrotanifolium_68865	Tanacetum abrotanifolium	Tanacetum abrotanifolium	Iran, Assadi et Olfat 68865 (TARI)	AB683260		AB683373	ingroup	
 T_abrotanifolium_O2004b	Tanacetum abrotanifolium	Tanacetum abrotanifolium	Oberprieler (2004b)	AJ864582	AJ864602	AB683374	ingroup	
 T_achilleifolium	Tanacetum achilleifolium	Tanacetum achilleifolium	Kazakhstan, Karis 609 (S)	AB683261	AB683262	AB683375	ingroup	
@@ -20,12 +20,12 @@ T_chiliophyllum_O2004b	Tanacetum chiliophyllum	Tanacetum chiliophyllum	Oberpriel
 T_chiliophyllum_oligocephalum	Tanacetum chiliophyllum var. oligocephalum	Tanacetum chiliophyllum var. oligocephalum	Iran, Sonboli et al. 1216 (MPH)	AB683276		AB683389	ingroup	
 T_cinerariifolium	Tanacetum cinerariifolium	Tanacetum cinerariifolium	Iran, Sonboli 990 (MPH)	AB683277		AB683390	ingroup	
 T_coccineum	Tanacetum coccineum	Tanacetum coccineum	Sonboli and Oberprieler (2010)	FN823081		AB683391	ingroup	
-T_corymbosum	Tanacetum corymbosum	Tanacetum corymbosum	Oberprieler and Vogt (2000)	AJ296414	AJ296449	AB683392	ingroup	PDF'te AJ3296414/AJ3296449 yazıyor (dizgi hatası); NCBI'da AJ296414/AJ296449 olarak doğrulandı
+T_corymbosum	Tanacetum corymbosum	Tanacetum corymbosum	Oberprieler and Vogt (2000)	AJ296414	AJ296449	AB683392	ingroup	printed as AJ3296414/AJ3296449 in the paper (typo); verified on NCBI as AJ296414/AJ296449
 T_demetrii	Tanacetum demetrii	Tanacetum demetrii	Georgia, Merello et al. s.n. (W, 2001-10597)	AB683278		AB683393	ingroup	
 T_densum	Tanacetum densum	Tanacetum densum	HB Jena, Oberprieler 9765	AB683279	AB683280	AB683394	ingroup	
 T_dumosum	Tanacetum dumosum	Tanacetum dumosum	Iran, Sonboli et al. 1168 (MPH)	AB683281		AB683395	ingroup	
 T_elbursense	Tanacetum elbursense	Tanacetum elbursense	Iran, Sonboli et al. 1109 (MPH)	AB683282		AB683396	ingroup	
-T_ferulaceum	Tanacetum ferulaceum	Gonospermum ferulaceum	Canary Islands, Hulten s.n. (S)	AB683283	AB683284	AB683397	ingroup	NCBI bugün Gonospermum ferulaceum adını kullanıyor
+T_ferulaceum	Tanacetum ferulaceum	Gonospermum ferulaceum	Canary Islands, Hulten s.n. (S)	AB683283	AB683284	AB683397	ingroup	NCBI now uses the name Gonospermum ferulaceum
 T_germanicopolitanum	Tanacetum germanicopolitanum	Tanacetum germanicopolitanum	Turkey, Bornmuller 14254 (S)	AB683285		AB683398	ingroup	
 T_griffithii	Tanacetum griffithii	Tanacetum griffithii	Afghanistan, Rechinger 37485 (B)	AB683286		AB683399	ingroup	
 T_haradjanii	Tanacetum haradjanii	Tanacetum haradjanii	Turkey, Davis 16366 (M)	AB683287		AB683400	ingroup	
@@ -34,13 +34,13 @@ T_hololeucum	Tanacetum hololeucum	Tanacetum hololeucum	Iran, Rechinger 6472 (S)	
 T_joharchii	Tanacetum joharchii	Tanacetum joharchii	Sonboli et al. (2010)	AB523746		AB683403	ingroup	
 T_khorassanicum	Tanacetum khorassanicum	Tanacetum khorassanicum	Iran, Rechinger 4937 (S)	AB683290		AB683404	ingroup	
 T_kotschyi_S2010	Tanacetum kotschyi	Tanacetum kotschyi	Sonboli et al. (2010)	AB523748		AB683405	ingroup	
-T_kotschyi_42053	Tanacetum kotschyi	Tanacetum kotschyi	Gemeinholzer et al. (2006) / Iran, Rechinger 42053 (B)	AJ880352	AB683292	AB683406	ingroup	ITS1 başka bir çalışmadan (Gemeinholzer 2006): ITS1 ve ITS2 farklı bireylerden olabilir
+T_kotschyi_42053	Tanacetum kotschyi	Tanacetum kotschyi	Gemeinholzer et al. (2006) / Iran, Rechinger 42053 (B)	AJ880352	AB683292	AB683406	ingroup	ITS1 from another study (Gemeinholzer et al. 2006): ITS1 and ITS2 may come from different individuals
 T_leptophyllum	Tanacetum leptophyllum	Tanacetum leptophyllum	Caucasus, Becker s.n. (S)	AB683293	AB683294	AB683407	ingroup	
-T_microphyllum	Tanacetum microphyllum	Vogtia microphylla	Gemeinholzer et al. (2006) / Spain, Castroviejo 9855 (B)	AJ880331	AB683296	AB683408	control	Makalede Vogtia cinsine taşındı; ayrı düşmesi beklenir. ITS1 başka çalışmadan
+T_microphyllum	Tanacetum microphyllum	Vogtia microphylla	Gemeinholzer et al. (2006) / Spain, Castroviejo 9855 (B)	AJ880331	AB683296	AB683408	control	moved to the genus Vogtia in the paper; expected to fall apart from Tanacetum. ITS1 from another study
 T_millefolium	Tanacetum millefolium	Tanacetum millefolium	Bulgaria, Emanuelsson 3014 (S)	AB683297	AB683298	AB683409	ingroup	
 T_mucroniferum	Tanacetum mucroniferum	Tanacetum mucroniferum	Turkey, Davis et Hedge 31785 (M)	AB683299	AB683300	AB683410	ingroup	
 T_nitens	Tanacetum nitens	Tanacetum nitens	Turkey, Mucen 183 (W, 1977-16564)	AB683301		AB683411	ingroup	
-T_paleaceum	Tanacetum paleaceum	Xylanthemum paleaceum	Afghanistan, Freitag 5828 (B)	AB683302		AB683412	ingroup	NCBI bugün Xylanthemum paleaceum adını kullanıyor
+T_paleaceum	Tanacetum paleaceum	Xylanthemum paleaceum	Afghanistan, Freitag 5828 (B)	AB683302		AB683412	ingroup	NCBI now uses the name Xylanthemum paleaceum
 T_partheniifolium	Tanacetum partheniifolium	Tanacetum partheniifolium	Iran, Sonboli et al. 1127 (MPH)	AB683303		AB683413	ingroup	
 T_parthenium_O2004b	Tanacetum parthenium	Tanacetum parthenium	Oberprieler (2004b)	AJ864587	AJ864607	AB683414	ingroup	
 T_parthenium_S2010	Tanacetum parthenium	Tanacetum parthenium	Sonboli and Oberprieler (2010)	FN823080		AB683415	ingroup	
@@ -61,8 +61,8 @@ T_sclerophyllum	Tanacetum sclerophyllum	Tanacetum sclerophyllum	Russia, Gross 32
 T_siculum	Tanacetum siculum	Tanacetum siculum	Italy, Oberprieler 10349	AB683321	AB683322	AB683430	ingroup	
 T_sonbolii	Tanacetum sonbolii	Tanacetum sonbolii	Iran, Sonboli et al. 998 (MPH)	AB683323		AB683431	ingroup	
 T_tabrisianum	Tanacetum tabrisianum	Tanacetum tabrisianum	Iran, Sonboli 1122 (MPH)	AB683324		AB683432	ingroup	
-T_tatsienense	Tanacetum tatsienense	Tanacetum tatsienense	China, Smith 10842 (S)	AB683325	AB683326	AB683433	control	Makalede Artemisiinae içine düştü, ITS2'de 19 bp delesyon yok; kontrol taksonu; ITS2 223 bp, diğerleri ~203 bp: 19 bp delesyonun yokluğu uzunlukta bile görünüyor
-T_tenuisectum	Tanacetum tenuisectum	Chrysanthemum tenuisectum	Sonboli et al. (2010)	AB523747		AB683434	ingroup	NCBI bugün Chrysanthemum tenuisectum adını kullanıyor; makale sonrası bir yeniden sınıflandırma, ağaçta yerine dikkat
+T_tatsienense	Tanacetum tatsienense	Tanacetum tatsienense	China, Smith 10842 (S)	AB683325	AB683326	AB683433	control	fell within Artemisiinae in the paper and lacks the 19-bp ITS2 deletion; control taxon. ITS2 is 223 bp vs ~203 bp in other Tanacetum
+T_tenuisectum	Tanacetum tenuisectum	Chrysanthemum tenuisectum	Sonboli et al. (2010)	AB523747		AB683434	ingroup	NCBI now uses the name Chrysanthemum tenuisectum (reclassified after the paper); check its position in the tree
 T_turcomanicum	Tanacetum turcomanicum	Tanacetum turcomanicum	Iran, Faghihnia et Zangooei 20867 (FUMH)	AB683327		AB683435	ingroup	
 T_uniflorum	Tanacetum uniflorum	Tanacetum uniflorum	Iran, Rechinger 41696 (S)	AB683328	AB683329	AB683436	ingroup	
 T_vahlii	Tanacetum vahlii	Tanacetum vahlii	Spain, Zubizarreta 12287 (B)	AB683330	AB683331	AB683437	ingroup	
