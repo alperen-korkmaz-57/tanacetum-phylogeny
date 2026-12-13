@@ -1,0 +1,481 @@
+IQ-TREE 2.0.7 built Nov 30 2024
+
+Input file name: results/alignments/ITS.aln.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 70 sequences with 493 nucleotide sites
+Number of constant sites: 311 (= 63.0832% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 311 (= 63.0832% of all sites)
+Number of parsimony informative sites: 91
+Number of distinct site patterns: 205
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TNe+R2
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+TNe+R2            -2581.327    5444.655 +    0.229    5558.740 +    0.506    6036.927 +    0.455
+TNe+G4            -2584.568    5449.137 -   0.0244    5561.296 +    0.141    6037.208 +    0.395
+TIM3e+R2          -2581.179    5446.359 +   0.0979    5562.393 +   0.0815    6042.831 -   0.0237
+TIMe+R2           -2581.316    5446.631 +   0.0854    5562.666 +   0.0711    6043.104 -   0.0207
+TIM2e+R2          -2581.323    5446.645 +   0.0848    5562.680 +   0.0706    6043.118 -   0.0206
+TIM3e+G4          -2584.426    5450.852 -   0.0104    5564.937 -   0.0228    6043.123 -   0.0205
+TIMe+G4           -2584.553    5451.107 -  0.00912    5565.192 -   0.0201    6043.378 -   0.0181
+TIM2e+G4          -2584.569    5451.138 -  0.00898    5565.223 -   0.0198    6043.410 -   0.0178
+TNe+I+G4          -2584.711    5451.421 -  0.00779    5565.507 -   0.0172    6043.693 -   0.0154
+K2P+R2            -2588.687    5457.375 - 0.000397    5569.534 -  0.00229    6045.446 -  0.00642
+K2P+G4            -2592.643    5463.285 - 2.07e-05    5573.540 - 0.000309    6047.156 -  0.00273
+TIM3e+I+G4        -2584.574    5453.149 -  0.00328    5569.183 -  0.00273    6049.621 - 0.000796
+TIMe+I+G4         -2584.692    5453.384 -  0.00292    5569.418 -  0.00243    6049.856 - 0.000708
+TIM2e+I+G4        -2584.707    5453.413 -  0.00288    5569.448 -  0.00239    6049.886 - 0.000698
+TN+F+G4           -2581.706    5449.413 -   0.0213    5567.418 -   0.0066    6050.085 - 0.000631
+TN+F+R2           -2578.677    5445.354 +    0.162    5565.354 -   0.0185    6050.228 - 0.000588
+K3P+R2            -2588.642    5459.284 - 0.000153    5573.369 - 0.000337    6051.555 - 0.000303
+K2P+I+G4          -2592.412    5464.824 - 9.57e-06    5576.983 - 5.53e-05    6052.895 - 0.000155
+K3P+G4            -2592.626    5465.252 - 7.73e-06    5577.411 - 4.47e-05    6053.323 - 0.000125
+SYM+R2            -2581.214    5450.428 -   0.0128    5570.428 -  0.00147    6055.302 - 4.65e-05
+SYM+G4            -2584.413    5454.826 -  0.00142    5572.831 - 0.000441    6055.498 - 4.22e-05
+HKY+F+R2          -2584.470    5454.941 -  0.00134    5572.946 - 0.000416    6055.613 - 3.98e-05
+TIM+F+G4          -2581.694    5451.388 -  0.00792    5571.388 - 0.000907    6056.261 - 2.88e-05
+TIM2+F+G4         -2581.696    5451.392 -  0.00791    5571.392 - 0.000906    6056.265 - 2.87e-05
+TIM3+F+G4         -2581.705    5451.409 -  0.00784    5571.409 - 0.000898    6056.283 - 2.85e-05
+TIM2+F+R2         -2578.636    5447.272 +    0.062    5569.289 -  0.00259    6056.346 - 2.76e-05
+TIM+F+R2          -2578.666    5447.332 +   0.0602    5569.349 -  0.00251    6056.406 - 2.68e-05
+TN+F+I+G4         -2581.772    5451.543 -  0.00733    5571.543 - 0.000839    6056.417 - 2.66e-05
+TIM3+F+R2         -2578.695    5447.389 +   0.0585    5569.407 -  0.00244    6056.463 -  2.6e-05
+HKY+F+G4          -2588.225    5460.451 - 8.53e-05    5576.485 - 7.09e-05    6056.923 - 2.07e-05
+K3P+I+G4          -2592.396    5466.791 - 3.58e-06    5580.877 - 7.89e-06    6059.063 - 7.09e-06
+TPM2u+F+R2        -2584.447    5456.894 - 0.000505    5576.894 - 5.78e-05    6061.767 - 1.84e-06
+TPM2+F+R2         -2584.447    5456.894 - 0.000505    5576.894 - 5.78e-05    6061.767 - 1.84e-06
+K3Pu+F+R2         -2584.487    5456.973 - 0.000485    5576.973 - 5.56e-05    6061.847 - 1.76e-06
+TPM3u+F+R2        -2584.500    5457.000 - 0.000479    5577.000 - 5.48e-05    6061.873 - 1.74e-06
+TPM3+F+R2         -2584.500    5457.000 - 0.000479    5577.000 - 5.48e-05    6061.873 - 1.74e-06
+SYM+I+G4          -2584.562    5457.124 -  0.00045    5577.124 - 5.15e-05    6061.997 - 1.64e-06
+TIM+F+I+G4        -2581.758    5453.517 -  0.00273    5575.534 - 0.000114    6062.590 - 1.22e-06
+TIM2+F+I+G4       -2581.764    5453.527 -  0.00272    5575.545 - 0.000114    6062.601 - 1.21e-06
+TIM3+F+I+G4       -2581.769    5453.539 -   0.0027    5575.556 - 0.000113    6062.613 -  1.2e-06
+HKY+F+I+G4        -2588.006    5462.011 - 3.91e-05    5580.017 - 1.21e-05    6062.684 - 1.16e-06
+K3Pu+F+G4         -2588.211    5462.423 - 3.18e-05    5580.429 - 9.88e-06    6063.096 - 9.44e-07
+TPM2u+F+G4        -2588.212    5462.423 - 3.18e-05    5580.429 - 9.87e-06    6063.096 - 9.44e-07
+TPM2+F+G4         -2588.212    5462.423 - 3.18e-05    5580.429 - 9.87e-06    6063.096 - 9.44e-07
+TPM3u+F+G4        -2588.224    5462.449 - 3.14e-05    5580.454 - 9.75e-06    6063.122 - 9.32e-07
+TPM3+F+G4         -2588.224    5462.449 - 3.14e-05    5580.454 - 9.75e-06    6063.122 - 9.32e-07
+TVMe+R2           -2588.490    5462.979 - 2.41e-05    5580.985 - 7.48e-06    6063.652 - 7.15e-07
+TVMe+G4           -2592.510    5469.019 - 1.18e-06    5585.053 - 9.78e-07    6065.491 - 2.85e-07
+GTR+F+G4          -2581.680    5455.360 -  0.00109    5579.418 - 1.64e-05    6068.635 - 5.92e-08
+TPM3u+F+I+G4      -2587.990    5463.979 - 1.46e-05    5583.979 - 1.67e-06    6068.852 - 5.31e-08
+TPM3+F+I+G4       -2587.990    5463.979 - 1.46e-05    5583.979 - 1.67e-06    6068.852 - 5.31e-08
+K3Pu+F+I+G4       -2587.991    5463.983 - 1.46e-05    5583.983 - 1.67e-06    6068.856 -  5.3e-08
+TPM2+F+I+G4       -2587.997    5463.994 - 1.45e-05    5583.994 - 1.66e-06    6068.867 - 5.27e-08
+TPM2u+F+I+G4      -2587.997    5463.994 - 1.45e-05    5583.994 - 1.66e-06    6068.867 - 5.27e-08
+GTR+F+R2          -2578.736    5451.472 -   0.0076    5577.593 - 4.08e-05    6068.946 - 5.07e-08
+TVMe+I+G4         -2592.283    5470.567 - 5.42e-07    5588.572 - 1.68e-07    6071.239 - 1.61e-08
+TVM+F+R2          -2584.405    5460.810 - 7.12e-05    5584.868 - 1.07e-06    6074.084 - 3.88e-09
+GTR+F+I+G4        -2581.770    5457.541 - 0.000365    5583.663 - 1.96e-06    6075.016 - 2.44e-09
+TVM+F+G4          -2588.193    5466.386 - 4.38e-06    5588.404 - 1.83e-07    6075.460 - 1.95e-09
+GTR+F+R3          -2578.608    5455.217 -  0.00117    5585.537 - 7.68e-07    6081.093 - 1.17e-10
+TVM+F+I+G4        -2587.963    5467.926 - 2.03e-06    5591.984 - 3.06e-08    6081.200 - 1.11e-10
+GTR+F+I           -2592.549    5477.099 - 2.07e-08    5601.157 - 3.12e-10    6090.373 - 1.13e-12
+GTR+F             -2634.702    5559.403 - 2.78e-26    5681.421 - 1.16e-27    6168.477 - 1.24e-29
+JC+R2             -2673.716    5625.431 - 1.28e-40    5735.686 - 1.91e-39    6209.302 - 1.69e-38
+JC+G4             -2677.413    5630.826 - 8.59e-42    5739.199 -  3.3e-40    6210.496 - 9.28e-39
+JC+I+G4           -2677.234    5632.469 - 3.78e-42    5742.724 - 5.66e-41    6216.339 -    5e-40
+F81+F+R2          -2669.317    5622.634 - 5.16e-40    5738.669 -  4.3e-40    6219.107 - 1.25e-40
+F81+F+G4          -2673.006    5628.011 - 3.51e-41    5742.097 - 7.74e-41    6220.283 - 6.96e-41
+F81+F+I+G4        -2672.798    5629.595 - 1.59e-41    5745.630 - 1.32e-41    6226.068 - 3.86e-42
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: TNe+R2
+
+Rate parameter R:
+
+  A-C: 1.0000
+  A-G: 3.4538
+  A-T: 1.0000
+  C-G: 1.0000
+  C-T: 6.8535
+  G-T: 1.0000
+
+State frequencies: (equal frequencies)
+
+Rate matrix Q:
+
+  A   -0.7624    0.1398    0.4828    0.1398
+  C    0.1398    -1.238    0.1398     0.958
+  G    0.4828    0.1398   -0.7624    0.1398
+  T    0.1398     0.958    0.1398    -1.238
+
+Model of rate heterogeneity: FreeRate with 2 categories
+Site proportion and rates:  (0.8126,0.4107) (0.1874,3.556)
+
+ Category  Relative_rate  Proportion
+  1         0.4107         0.8126
+  2         3.556          0.1874
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2566.3009 (s.e. 130.6402)
+Unconstrained log-likelihood (without tree): -1927.6047
+Number of free parameters (#branches + #model parameters): 141
+Akaike information criterion (AIC) score: 5414.6017
+Corrected Akaike information criterion (AICc) score: 5528.6872
+Bayesian information criterion (BIC) score: 6006.8735
+
+Total tree length (sum of branch lengths): 0.7449
+Sum of internal branch lengths: 0.2197 (29.4903% of tree length)
+
+WARNING: 26 near-zero internal branches (<0.0020) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Tanacetopsis_eriobasis' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
+                                                 +**T_abrotanifolium_68865
+                                              +--| (85/93)
+                                              |  +**T_abrotanifolium_O2004b
+                                           +**| (0/3)
+                                           |  |  +---T_armenum
+                                           |  +**| (0/6)
+                                           |     |  +------T_cinerariifolium
+                                           |     +**| (0/6)
+                                           |        |        +--T_coccineum
+                                           |        |     +--| (88.9/90)
+                                           |        |     |  +--T_roseum
+                                           |        |  +--| (83/70)
+                                           |        |  |  |  +**T_khorassanicum
+                                           |        |  |  +**| (0/61)
+                                           |        |  |     +--T_walteri
+                                           |        +**| (0/50)
+                                           |           +**T_turcomanicum
+                                        +--| (82.2/37)
+                                        |  |                             +--T_achilleifolium
+                                        |  |                          +**| (0/21)
+                                        |  |                          |  +**T_uniflorum
+                                        |  |                       +--| (85/44)
+                                        |  |                       |  +--T_polycephalum_duderanum
+                                        |  |                    +--| (77.3/59)
+                                        |  |                    |  |              +--T_aucherianum
+                                        |  |                    |  |           +**| (0/36)
+                                        |  |                    |  |           |  |     +**T_elbursense
+                                        |  |                    |  |           |  |  +**| (0/88)
+                                        |  |                    |  |           |  |  |  +--T_polycephalum_farsicum
+                                        |  |                    |  |           |  +--| (85.9/98)
+                                        |  |                    |  |           |     +--T_tabrisianum
+                                        |  |                    |  |        +**| (0/6)
+                                        |  |                    |  |        |  +**T_chiliophyllum_oligocephalum
+                                        |  |                    |  |     +**| (0/5)
+                                        |  |                    |  |     |  +**T_chiliophyllum_chiliophyllum
+                                        |  |                    |  |  +**| (0/9)
+                                        |  |                    |  |  |  +**T_chiliophyllum_O2004b
+                                        |  |                    |  +**| (0/17)
+                                        |  |                    |     +--T_polycephalum_argyrophyllum
+                                        |  |                 +--| (79.2/88)
+                                        |  |                 |  +--T_sonbolii
+                                        |  |              +--| (80.3/87)
+                                        |  |              |  |           +**T_bipinnatum
+                                        |  |              |  |        +**| (0/70)
+                                        |  |              |  |        |  +**T_sclerophyllum
+                                        |  |              |  |     +--| (78.7/98)
+                                        |  |              |  |     |  +--T_millefolium
+                                        |  |              |  |  +--| (87.3/97)
+                                        |  |              |  |  |  +--T_santolina
+                                        |  |              |  +--| (78/94)
+                                        |  |              |     |  +--T_siculum
+                                        |  |              |     +--| (76.9/99)
+                                        |  |              |        +--T_vulgare
+                                        |  |           +--| (71.3/57)
+                                        |  |           |  |      +**T_bachtiaricum
+                                        |  |           |  |  +---| (96.7/100)
+                                        |  |           |  |  |   +**T_dumosum
+                                        |  |           |  +**| (0/23)
+                                        |  |           |     +---T_mucroniferum
+                                        |  |        +**| (0/48)
+                                        |  |        |  +**T_hololeucum
+                                        |  |     +--| (90.3/90)
+                                        |  |     |  +--T_bamianicum
+                                        |  |  +--| (0/49)
+                                        |  |  |  |        +------------T_alyssifolium
+                                        |  |  |  |     +--| (72.1/63)
+                                        |  |  |  |     |  +--T_ferulaceum
+                                        |  |  |  |  +**| (0/6)
+                                        |  |  |  |  |  |  +--T_leptophyllum
+                                        |  |  |  |  |  +**| (0/30)
+                                        |  |  |  |  |     +---T_pseudachillea
+                                        |  |  |  +--| (77/41)
+                                        |  |  |     |   +--T_densum
+                                        |  |  |     +---| (94.2/95)
+                                        |  |  |         +---T_vahlii
+                                        |  +**| (0/2)
+                                        |     |     +--T_budjnurdense
+                                        |     |  +**| (0/37)
+                                        |     |  |  |  +--T_pinnatum_1118
+                                        |     |  |  +--| (78.4/97)
+                                        |     |  |     +---T_pinnatum_O2004b
+                                        |     +--| (95.9/92)
+                                        |        |  +**T_germanicopolitanum
+                                        |        +--| (83.4/82)
+                                        |           |  +---T_haussknechtii
+                                        |           +--| (86.8/98)
+                                        |              +--T_nitens
+                                     +--| (79.6/59)
+                                     |  |         +**T_argenteum_canum
+                                     |  |     +---| (94.7/99)
+                                     |  |     |   +---T_argenteum_flabellifolium
+                                     |  |  +--| (85.8/85)
+                                     |  |  |  +---T_haradjanii
+                                     |  +**| (0/20)
+                                     |     |        +--T_balsamita_1126
+                                     |     |     +--| (87.2/98)
+                                     |     |     |  +**T_balsamita_O2004b
+                                     |     |  +--| (30.4/72)
+                                     |     |  |  |     +--T_demetrii
+                                     |     |  |  |  +**| (0/50)
+                                     |     |  |  |  |  |  +**T_partheniifolium
+                                     |     |  |  |  |  +**| (0/68)
+                                     |     |  |  |  |     +**T_parthenium_O2004b
+                                     |     |  |  +--| (91.7/94)
+                                     |     |  |     +--T_parthenium_S2010
+                                     |     +**| (0/26)
+                                     |        |           +----T_corymbosum
+                                     |        |        +--| (83.5/96)
+                                     |        |        |  +---T_poteriifolium
+                                     |        |     +--| (73.5/86)
+                                     |        |     |  |     +--T_griffithii
+                                     |        |     |  |  +--| (89.3/99)
+                                     |        |     |  |  |  +**T_paleaceum
+                                     |        |     |  +--| (92.9/99)
+                                     |        |     |     |     +-------------T_joharchii
+                                     |        |     |     |  +**| (0/37)
+                                     |        |     |     |  |  +--T_salsugineum
+                                     |        |     |     +--| (75/97)
+                                     |        |     |        |       +--T_kotschyi_S2010
+                                     |        |     |        |  +----| (98.5/100)
+                                     |        |     |        |  |    +**T_kotschyi_42053
+                                     |        |     |        +**| (0/39)
+                                     |        |     |           +--T_tenuisectum
+                                     |        |  +**| (0/32)
+                                     |        |  |  |          +**T_punctatum_O2004b
+                                     |        |  |  +----------| (99.9/100)
+                                     |        |  |             +**T_punctatum_49833
+                                     |        +--| (67.2/28)
+                                     |           +------T_zahlbruckneri
+                                  +--| (77.1/86)
+                                  |  +--------T_porphyrostephanum
+                 +----------------| (98.9/100)
+                 |                +--------------T_microphyllum
++----------------| (97.7/100)
+|                +-------------------------T_tatsienense
+|
++--------------Sclerorhachis_platyrhachis
+|
++----------------Tanacetopsis_eriobasis
+
+Tree in newick format:
+
+(Tanacetopsis_eriobasis:0.0374576684,Sclerorhachis_platyrhachis:0.0343273830,(((((((T_abrotanifolium_68865:0.0000010115,T_abrotanifolium_O2004b:0.0000010115)85/93:0.0022562171,(T_armenum:0.0092020593,(T_cinerariifolium:0.0164337211,(((T_coccineum:0.0023289329,T_roseum:0.0069411998)88.9/90:0.0045589958,(T_khorassanicum:0.0000010115,T_walteri:0.0044779382)0/61:0.0000020682)83/70:0.0022451378,T_turcomanicum:0.0000010115)0/50:0.0000020248)0/6:0.0000010814)0/6:0.0000023231)0/3:0.0000023721,((((((((((T_achilleifolium:0.0044954328,T_uniflorum:0.0000010115)0/21:0.0000021266,T_polycephalum_duderanum:0.0022530671)85/44:0.0022569871,(((((T_aucherianum:0.0045405862,((T_elbursense:0.0000010115,T_polycephalum_farsicum:0.0045029917)0/88:0.0000021412,T_tabrisianum:0.0022635239)85.9/98:0.0022568825)0/36:0.0000021600,T_chiliophyllum_oligocephalum:0.0000010115)0/6:0.0000010116,T_chiliophyllum_chiliophyllum:0.0000010115)0/5:0.0000010116,T_chiliophyllum_O2004b:0.0000010115)0/9:0.0000020491,T_polycephalum_argyrophyllum:0.0022886573)0/17:0.0000028178)77.3/59:0.0022396198,T_sonbolii:0.0045875150)79.2/88:0.0022861261,((((T_bipinnatum:0.0000010115,T_sclerophyllum:0.0000010115)0/70:0.0000021130,T_millefolium:0.0022407131)78.7/98:0.0021892015,T_santolina:0.0046141646)87.3/97:0.0046126425,(T_siculum:0.0069312786,T_vulgare:0.0045453873)76.9/99:0.0023010270)78/94:0.0022713667)80.3/87:0.0022359714,((T_bachtiaricum:0.0000020683,T_dumosum:0.0000020667)96.7/100:0.0107812005,T_mucroniferum:0.0091453255)0/23:0.0000029840)71.3/57:0.0025841800,T_hololeucum:0.0000010115)0/48:0.0000026732,T_bamianicum:0.0046006949)90.3/90:0.0045427447,(((T_alyssifolium:0.0287529218,T_ferulaceum:0.0048768446)72.1/63:0.0020961516,(T_leptophyllum:0.0067901822,T_pseudachillea:0.0092849551)0/30:0.0000020780)0/6:0.0000025368,(T_densum:0.0068067737,T_vahlii:0.0091355808)94.2/95:0.0089627326)77/41:0.0022303657)0/49:0.0022061970,((T_budjnurdense:0.0069328495,(T_pinnatum_1118:0.0022473609,T_pinnatum_O2004b:0.0092928903)78.4/97:0.0022755613)0/37:0.0000020538,(T_germanicopolitanum:0.0000029676,(T_haussknechtii:0.0092674231,T_nitens:0.0022514492)86.8/98:0.0045739559)83.4/82:0.0022573844)95.9/92:0.0068283684)0/2:0.0000023347)82.2/37:0.0022532232,(((T_argenteum_canum:0.0020148569,T_argenteum_flabellifolium:0.0095438583)94.7/99:0.0095994657,T_haradjanii:0.0092673821)85.8/85:0.0045638412,(((T_balsamita_1126:0.0022662153,T_balsamita_O2004b:0.0000010115)87.2/98:0.0045608868,((T_demetrii:0.0022703565,(T_partheniifolium:0.0000010115,T_parthenium_O2004b:0.0000010115)0/68:0.0000010116)0/50:0.0000010116,T_parthenium_S2010:0.0022467120)91.7/94:0.0068951277)30.4/72:0.0045675709,((((T_corymbosum:0.0116223458,T_poteriifolium:0.0093836471)83.5/96:0.0043861448,((T_griffithii:0.0045157182,T_paleaceum:0.0000021334)89.3/99:0.0045322419,((T_joharchii:0.0309650129,T_salsugineum:0.0022477577)0/37:0.0000020874,((T_kotschyi_S2010:0.0045190712,T_kotschyi_42053:0.0000010115)98.5/100:0.0114151473,T_tenuisectum:0.0068119853)0/39:0.0000025704)75/97:0.0022480450)92.9/99:0.0068557989)73.5/86:0.0022931346,(T_punctatum_O2004b:0.0000020750,T_punctatum_49833:0.0000028726)99.9/100:0.0258603215)0/32:0.0000021123,T_zahlbruckneri:0.0162842033)67.2/28:0.0022431783)0/26:0.0000028517)0/20:0.0000023248)79.6/59:0.0036443667,T_porphyrostephanum:0.0197266288)77.1/86:0.0069989063,T_microphyllum:0.0325253692)98.9/100:0.0375570863,T_tatsienense:0.0562871985)97.7/100:0.0370051962);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2566.702338
+Robinson-Foulds distance between ML tree and consensus tree: 30
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----------------Tanacetopsis_eriobasis
+| (100)
++--------------Sclerorhachis_platyrhachis
+|
+|                                                +--T_abrotanifolium_68865
+|                                             +--| (93)
+|                                             |  +--T_abrotanifolium_O2004b
+|                                          +--| (17)
+|                                          |  |                       +--T_achilleifolium
+|                                          |  |                    +--| (59)
+|                                          |  |                    |  |              +--T_aucherianum
+|                                          |  |                    |  |           +--| (36)
+|                                          |  |                    |  |           |  |     +--T_elbursense
+|                                          |  |                    |  |           |  |  +--| (88)
+|                                          |  |                    |  |           |  |  |  +--T_polycephalum_farsicum
+|                                          |  |                    |  |           |  +--| (98)
+|                                          |  |                    |  |           |     +--T_tabrisianum
+|                                          |  |                    |  |        +--| (11)
+|                                          |  |                    |  |        |  |  +--T_polycephalum_duderanum
+|                                          |  |                    |  |        |  +--| (55)
+|                                          |  |                    |  |        |     +--T_uniflorum
+|                                          |  |                    |  |     +--| (8)
+|                                          |  |                    |  |     |  |  +--T_chiliophyllum_chiliophyllum
+|                                          |  |                    |  |     |  +--| (16)
+|                                          |  |                    |  |     |     +--T_chiliophyllum_oligocephalum
+|                                          |  |                    |  |  +--| (17)
+|                                          |  |                    |  |  |  +--T_chiliophyllum_O2004b
+|                                          |  |                    |  +--| (53)
+|                                          |  |                    |     +--T_polycephalum_argyrophyllum
+|                                          |  |                 +--| (88)
+|                                          |  |                 |  +--T_sonbolii
+|                                          |  |              +--| (87)
+|                                          |  |              |  |           +--T_bipinnatum
+|                                          |  |              |  |        +--| (70)
+|                                          |  |              |  |        |  +--T_sclerophyllum
+|                                          |  |              |  |     +--| (98)
+|                                          |  |              |  |     |  +--T_millefolium
+|                                          |  |              |  |  +--| (97)
+|                                          |  |              |  |  |  +--T_santolina
+|                                          |  |              |  +--| (94)
+|                                          |  |              |     |  +--T_siculum
+|                                          |  |              |     +--| (99)
+|                                          |  |              |        +--T_vulgare
+|                                          |  |           +--| (58)
+|                                          |  |           |  |   +--T_bachtiaricum
+|                                          |  |           |  +---| (100)
+|                                          |  |           |      +--T_dumosum
+|                                          |  |        +--| (57)
+|                                          |  |        |  +---T_mucroniferum
+|                                          |  |     +--| (48)
+|                                          |  |     |  +--T_hololeucum
+|                                          |  |  +--| (90)
+|                                          |  |  |  +--T_bamianicum
+|                                          |  +--| (49)
+|                                          |     |     +------------T_alyssifolium
+|                                          |     |  +--| (63)
+|                                          |     |  |  +--T_ferulaceum
+|                                          |     +--| (41)
+|                                          |        |      +--T_densum
+|                                          |        |  +---| (95)
+|                                          |        |  |   +---T_vahlii
+|                                          |        +--| (15)
+|                                          |           |  +--T_leptophyllum
+|                                          |           +--| (30)
+|                                          |              +---T_pseudachillea
+|                                       +--|
+|                                       |  |        +---T_armenum
+|                                       |  |     +--| (17)
+|                                       |  |     |  |        +--T_coccineum
+|                                       |  |     |  |     +--| (90)
+|                                       |  |     |  |     |  +--T_roseum
+|                                       |  |     |  |  +--| (70)
+|                                       |  |     |  |  |  |  +--T_khorassanicum
+|                                       |  |     |  |  |  +--| (61)
+|                                       |  |     |  |  |     +--T_walteri
+|                                       |  |     |  +--| (50)
+|                                       |  |     |     +--T_turcomanicum
+|                                       |  |  +--| (14)
+|                                       |  |  |  |     +--T_budjnurdense
+|                                       |  |  |  |  +--| (54)
+|                                       |  |  |  |  |  |  +--T_germanicopolitanum
+|                                       |  |  |  |  |  +--| (82)
+|                                       |  |  |  |  |     |  +---T_haussknechtii
+|                                       |  |  |  |  |     +--| (98)
+|                                       |  |  |  |  |        +--T_nitens
+|                                       |  |  |  +--| (92)
+|                                       |  |  |     |  +--T_pinnatum_1118
+|                                       |  |  |     +--| (97)
+|                                       |  |  |        +---T_pinnatum_O2004b
+|                                       |  +--| (12)
+|                                       |     +------T_cinerariifolium
+|                                    +--| (37)
+|                                    |  |         +--T_argenteum_canum
+|                                    |  |     +---| (99)
+|                                    |  |     |   +---T_argenteum_flabellifolium
+|                                    |  |  +--| (85)
+|                                    |  |  |  +---T_haradjanii
+|                                    |  +--| (20)
+|                                    |     |           +--T_balsamita_1126
+|                                    |     |        +--| (98)
+|                                    |     |        |  +--T_balsamita_O2004b
+|                                    |     |     +--| (72)
+|                                    |     |     |  |     +--T_demetrii
+|                                    |     |     |  |  +--| (50)
+|                                    |     |     |  |  |  |  +--T_partheniifolium
+|                                    |     |     |  |  |  +--| (68)
+|                                    |     |     |  |  |     +--T_parthenium_O2004b
+|                                    |     |     |  +--| (94)
+|                                    |     |     |     +--T_parthenium_S2010
+|                                    |     |  +--| (33)
+|                                    |     |  |  |        +----T_corymbosum
+|                                    |     |  |  |     +--| (96)
+|                                    |     |  |  |     |  +---T_poteriifolium
+|                                    |     |  |  |  +--| (86)
+|                                    |     |  |  |  |  |     +--T_griffithii
+|                                    |     |  |  |  |  |  +--| (99)
+|                                    |     |  |  |  |  |  |  +--T_paleaceum
+|                                    |     |  |  |  |  +--| (99)
+|                                    |     |  |  |  |     |     +-------------T_joharchii
+|                                    |     |  |  |  |     |  +--| (37)
+|                                    |     |  |  |  |     |  |  +--T_salsugineum
+|                                    |     |  |  |  |     +--| (97)
+|                                    |     |  |  |  |        |       +--T_kotschyi_S2010
+|                                    |     |  |  |  |        |  +----| (100)
+|                                    |     |  |  |  |        |  |    +--T_kotschyi_42053
+|                                    |     |  |  |  |        +--| (39)
+|                                    |     |  |  |  |           +--T_tenuisectum
+|                                    |     |  |  +--| (40)
+|                                    |     |  |     +------T_zahlbruckneri
+|                                    |     +--| (26)
+|                                    |        |          +--T_punctatum_O2004b
+|                                    |        +----------| (100)
+|                                    |                   +--T_punctatum_49833
+|                                 +--| (59)
+|                                 |  +--------T_porphyrostephanum
+|                +----------------| (86)
+|                |                +--------------T_microphyllum
++----------------| (100)
+                 +-------------------------T_tatsienense
+
+
+Consensus tree in newick format: 
+
+(Tanacetopsis_eriobasis:0.0376816933,Sclerorhachis_platyrhachis:0.0345321275,(((((((T_abrotanifolium_68865:0.0000029853,T_abrotanifolium_O2004b:0.0000029853)93:0.0022686450,((((((((T_achilleifolium:0.0045542135,(((((T_aucherianum:0.0045651608,((T_elbursense:0.0000029853,T_polycephalum_farsicum:0.0045267309)88:0.0000029853,T_tabrisianum:0.0022757932)98:0.0022690764)36:0.0000029853,(T_polycephalum_duderanum:0.0022653575,T_uniflorum:0.0000029853)55:0.0022693600)11:0.0000029853,(T_chiliophyllum_chiliophyllum:0.0000029853,T_chiliophyllum_oligocephalum:0.0000029853)16:0.0000029853)8:0.0000029853,T_chiliophyllum_O2004b:0.0000029853)17:0.0000029853,T_polycephalum_argyrophyllum:0.0023011899)53:0.0022604718)59:0.0000029853,T_sonbolii:0.0045905928)88:0.0022785756,((((T_bipinnatum:0.0000029853,T_sclerophyllum:0.0000029853)70:0.0000029853,T_millefolium:0.0022528112)98:0.0022007150,T_santolina:0.0046397075)97:0.0046382110,(T_siculum:0.0069695232,T_vulgare:0.0045701696)99:0.0023137291)94:0.0022832881)87:0.0022482694,(T_bachtiaricum:0.0000029853,T_dumosum:0.0000029853)100:0.0108397686)58:0.0000029853,T_mucroniferum:0.0091953151)57:0.0025983714,T_hololeucum:0.0000029853)48:0.0000023574,T_bamianicum:0.0046258438)90:0.0045678228,((T_alyssifolium:0.0289144316,T_ferulaceum:0.0049053055)63:0.0021073621,((T_densum:0.0068433073,T_vahlii:0.0091848808)95:0.0090110163,(T_leptophyllum:0.0068266564,T_pseudachillea:0.0093365290)30:0.0000029853)15:0.0000029853)41:0.0022418548)49:0.0000029853)17:0.0000029853,(((T_armenum:0.0092538659,(((T_coccineum:0.0023421712,T_roseum:0.0069802307)90:0.0045843988,(T_khorassanicum:0.0000029853,T_walteri:0.0045020634)61:0.0000029853)70:0.0022577957,T_turcomanicum:0.0000029853)50:0.0020774778)17:0.0001361920,((T_budjnurdense:0.0069712779,(T_germanicopolitanum:0.0000029853,(T_haussknechtii:0.0093194554,T_nitens:0.0022639076)98:0.0045991862)82:0.0022696907)54:0.0000029853,(T_pinnatum_1118:0.0022596357,T_pinnatum_O2004b:0.0093455683)97:0.0022880280)92:0.0068655449)14:0.0000029853,T_cinerariifolium:0.0165261662)12:0.0000029853):0.0022660225,(((T_argenteum_canum:0.0020256669,T_argenteum_flabellifolium:0.0096041039)99:0.0096600407,T_haradjanii:0.0093238342)85:0.0045925979,((((T_balsamita_1126:0.0022801822,T_balsamita_O2004b:0.0000029853)98:0.0069155729,((T_demetrii:0.0022844586,(T_partheniifolium:0.0000029853,T_parthenium_O2004b:0.0000029853)68:0.0000029853)50:0.0000029853,T_parthenium_S2010:0.0022605399)94:0.0046096160)72:0.0045888456,(((T_corymbosum:0.0116954009,T_poteriifolium:0.0094419771)96:0.0044287691,((T_griffithii:0.0045427084,T_paleaceum:0.0000029853)99:0.0045592566,((T_joharchii:0.0311590587,T_salsugineum:0.0022617554)37:0.0000029853,((T_kotschyi_S2010:0.0045464188,T_kotschyi_42053:0.0000029853)100:0.0114867065,T_tenuisectum:0.0068545554)39:0.0000029853)97:0.0022621418)99:0.0068822529)86:0.0023040450,T_zahlbruckneri:0.0163640406)40:0.0000029853)33:0.0000029853,(T_punctatum_O2004b:0.0000029853,T_punctatum_49833:0.0000029853)100:0.0260335644)26:0.0022464950)20:0.0000029853)37:0.0036687264,T_porphyrostephanum:0.0198382162)59:0.0070378757,T_microphyllum:0.0327192033)86:0.0378075219,T_tatsienense:0.0566344085)100:0.0372442940)100;
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 13 16:39:28 2026
+Total CPU time used: 26.981148 seconds (0h:0m:26s)
+Total wall-clock time used: 14.15454378 seconds (0h:0m:14s)
+

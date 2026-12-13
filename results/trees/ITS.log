@@ -1,0 +1,308 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Nov 30 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    ALPEREN-MONSTER (AVX2, FMA3, 15 GB RAM)
+Command: iqtree2 -s results/alignments/ITS.aln.fasta -m MFP -B 1000 -alrt 1000 -o Tanacetopsis_eriobasis,Sclerorhachis_platyrhachis -seed 12345 -T AUTO --prefix results/trees/ITS
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 16:38:26 2026
+Kernel:  AVX+FMA - auto-detect threads (20 CPU cores detected)
+
+Reading alignment file results/alignments/ITS.aln.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 70 sequences with 493 columns, 205 distinct patterns
+91 parsimony-informative, 91 singleton sites, 311 constant sites
+                               Gap/Ambiguity  Composition  p-value
+   1  Tanacetopsis_eriobasis           4.06%    passed     93.82%
+   2  Sclerorhachis_platyrhachis       3.85%    passed     82.31%
+   3  T_abrotanifolium_68865           7.30%    passed     99.85%
+   4  T_abrotanifolium_O2004b          7.51%    passed     99.94%
+   5  T_achilleifolium                 7.10%    passed     99.92%
+   6  T_alyssifolium                   7.91%    passed     99.60%
+   7  T_argenteum_canum                7.51%    passed     99.25%
+   8  T_argenteum_flabellifolium       7.51%    passed     99.76%
+   9  T_armenum                        7.71%    passed     99.86%
+  10  T_aucherianum                    7.51%    passed     99.97%
+  11  T_bachtiaricum                   6.09%    passed     96.37%
+  12  T_balsamita_1126                 7.51%    passed     99.67%
+  13  T_balsamita_O2004b               7.71%    passed     99.56%
+  14  T_bamianicum                     7.30%    passed     99.12%
+  15  T_bipinnatum                     7.30%    passed     97.32%
+  16  T_budjnurdense                   7.71%    passed     96.24%
+  17  T_chiliophyllum_chiliophyllum    7.30%    passed     99.83%
+  18  T_chiliophyllum_O2004b           7.71%    passed     99.60%
+  19  T_chiliophyllum_oligocephalum    8.11%    passed     99.71%
+  20  T_cinerariifolium                8.11%    passed     94.81%
+  21  T_coccineum                      7.91%    passed     97.74%
+  22  T_corymbosum                     7.51%    passed     92.61%
+  23  T_demetrii                       7.51%    passed     97.28%
+  24  T_densum                         6.49%    passed     98.79%
+  25  T_dumosum                        6.29%    passed     95.83%
+  26  T_elbursense                     7.91%    passed     99.82%
+  27  T_ferulaceum                     7.51%    passed     99.94%
+  28  T_germanicopolitanum             7.30%    passed     99.72%
+  29  T_griffithii                     7.51%    passed     99.81%
+  30  T_haradjanii                     7.30%    passed     97.55%
+  31  T_haussknechtii                  7.30%    passed     99.18%
+  32  T_hololeucum                     7.10%    passed     99.69%
+  33  T_joharchii                      7.10%    passed     95.17%
+  34  T_khorassanicum                  6.90%    passed     98.53%
+  35  T_kotschyi_S2010                 7.51%    passed     98.93%
+  36  T_kotschyi_42053                 7.30%    passed     99.93%
+  37  T_leptophyllum                   7.30%    passed     99.95%
+  38  T_microphyllum                   6.49%    passed     96.94%
+  39  T_millefolium                    7.30%    passed     98.88%
+  40  T_mucroniferum                   7.30%    passed     99.83%
+  41  T_nitens                         7.51%    passed     99.84%
+  42  T_paleaceum                      7.10%    passed     98.71%
+  43  T_partheniifolium                7.91%    passed     98.74%
+  44  T_parthenium_O2004b              7.71%    passed     98.91%
+  45  T_parthenium_S2010               7.30%    passed     97.79%
+  46  T_pinnatum_1118                  7.30%    passed     99.42%
+  47  T_pinnatum_O2004b                7.71%    passed     99.03%
+  48  T_polycephalum_argyrophyllum     8.11%    passed     99.91%
+  49  T_polycephalum_duderanum         7.71%    passed    100.00%
+  50  T_polycephalum_farsicum          7.30%    passed     99.18%
+  51  T_porphyrostephanum              7.51%    passed     94.78%
+  52  T_poteriifolium                  7.30%    passed     94.53%
+  53  T_pseudachillea                  7.91%    passed     99.29%
+  54  T_punctatum_O2004b               7.51%    passed     98.30%
+  55  T_punctatum_49833                7.30%    passed     97.50%
+  56  T_roseum                         7.91%    passed     98.99%
+  57  T_salsugineum                    7.51%    passed     96.73%
+  58  T_santolina                      7.91%    passed     93.47%
+  59  T_sclerophyllum                  7.30%    passed     97.32%
+  60  T_siculum                        8.52%    passed     92.37%
+  61  T_sonbolii                       7.71%    passed     99.56%
+  62  T_tabrisianum                    7.30%    passed     98.33%
+  63  T_tatsienense                    3.04%    passed     84.35%
+  64  T_tenuisectum                    7.30%    passed     99.48%
+  65  T_turcomanicum                   8.72%    passed     97.23%
+  66  T_uniflorum                      7.51%    passed     99.81%
+  67  T_vahlii                         6.49%    passed     99.48%
+  68  T_vulgare                        7.30%    passed     98.52%
+  69  T_walteri                        6.49%    passed     99.60%
+  70  T_zahlbruckneri                  7.30%    passed     98.32%
+****  TOTAL                            7.27%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: T_sclerophyllum is identical to T_bipinnatum but kept for subsequent analysis
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+Measuring multi-threading efficiency up to 20 CPU cores
+Increase to 10 rounds for branch lengths
+1137 trees examined
+Threads: 1 / Time: 20.005 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -3796
+Threads: 2 / Time: 13.552 sec / Speedup: 1.476 / Efficiency: 74% / LogL: -3796
+Threads: 3 / Time: 13.388 sec / Speedup: 1.494 / Efficiency: 50% / LogL: -3796
+BEST NUMBER OF THREADS: 2
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -2581.889
+Optimal log-likelihood: -2581.791
+Rate parameters:  A-C: 1.06207  A-G: 3.31748  A-T: 0.99545  C-G: 0.97957  C-T: 6.07747  G-T: 1.00000
+Base frequencies:  A: 0.236  C: 0.236  G: 0.247  T: 0.281
+Proportion of invariable sites: 0.301
+Gamma shape alpha: 1.251
+Parameters optimization took 1 rounds (0.013 sec)
+Time for fast ML tree search: 0.062 seconds
+
+NOTE: ModelFinder requires 5 MB RAM!
+ModelFinder will test up to 286 DNA models (sample size: 493) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         2634.702     145 5559.403     5681.421     6168.477
+  2  GTR+F+I       2592.549     146 5477.099     5601.157     6090.373
+  3  GTR+F+G4      2581.680     146 5455.360     5579.418     6068.635
+  4  GTR+F+I+G4    2581.770     147 5457.541     5583.663     6075.016
+  5  GTR+F+R2      2578.736     147 5451.472     5577.593     6068.946
+  6  GTR+F+R3      2578.608     149 5455.217     5585.537     6081.093
+ 16  SYM+G4        2584.413     143 5454.826     5572.831     6055.498
+ 17  SYM+I+G4      2584.562     144 5457.124     5577.124     6061.997
+ 18  SYM+R2        2581.214     144 5450.428     5570.428     6055.302
+ 29  TVM+F+G4      2588.193     145 5466.386     5588.404     6075.460
+ 30  TVM+F+I+G4    2587.963     146 5467.926     5591.984     6081.200
+ 31  TVM+F+R2      2584.405     146 5460.810     5584.868     6074.084
+ 42  TVMe+G4       2592.510     142 5469.019     5585.053     6065.491
+ 43  TVMe+I+G4     2592.283     143 5470.567     5588.572     6071.239
+ 44  TVMe+R2       2588.490     143 5462.979     5580.985     6063.652
+ 55  TIM3+F+G4     2581.705     144 5451.409     5571.409     6056.283
+ 56  TIM3+F+I+G4   2581.769     145 5453.539     5575.556     6062.613
+ 57  TIM3+F+R2     2578.695     145 5447.389     5569.407     6056.463
+ 68  TIM3e+G4      2584.426     141 5450.852     5564.937     6043.123
+ 69  TIM3e+I+G4    2584.574     142 5453.149     5569.183     6049.621
+ 70  TIM3e+R2      2581.179     142 5446.359     5562.393     6042.831
+ 81  TIM2+F+G4     2581.696     144 5451.392     5571.392     6056.265
+ 82  TIM2+F+I+G4   2581.764     145 5453.527     5575.545     6062.601
+ 83  TIM2+F+R2     2578.636     145 5447.272     5569.289     6056.346
+ 94  TIM2e+G4      2584.569     141 5451.138     5565.223     6043.410
+ 95  TIM2e+I+G4    2584.707     142 5453.413     5569.448     6049.886
+ 96  TIM2e+R2      2581.323     142 5446.645     5562.680     6043.118
+107  TIM+F+G4      2581.694     144 5451.388     5571.388     6056.261
+108  TIM+F+I+G4    2581.758     145 5453.517     5575.534     6062.590
+109  TIM+F+R2      2578.666     145 5447.332     5569.349     6056.406
+120  TIMe+G4       2584.553     141 5451.107     5565.192     6043.378
+121  TIMe+I+G4     2584.692     142 5453.384     5569.418     6049.856
+122  TIMe+R2       2581.316     142 5446.631     5562.666     6043.104
+133  TPM3u+F+G4    2588.224     143 5462.449     5580.454     6063.122
+134  TPM3u+F+I+G4  2587.990     144 5463.979     5583.979     6068.852
+135  TPM3u+F+R2    2584.500     144 5457.000     5577.000     6061.873
+146  TPM3+F+G4     2588.224     143 5462.449     5580.454     6063.122
+147  TPM3+F+I+G4   2587.990     144 5463.979     5583.979     6068.852
+148  TPM3+F+R2     2584.500     144 5457.000     5577.000     6061.873
+159  TPM2u+F+G4    2588.212     143 5462.423     5580.429     6063.096
+160  TPM2u+F+I+G4  2587.997     144 5463.994     5583.994     6068.867
+161  TPM2u+F+R2    2584.447     144 5456.894     5576.894     6061.767
+172  TPM2+F+G4     2588.212     143 5462.423     5580.429     6063.096
+173  TPM2+F+I+G4   2587.997     144 5463.994     5583.994     6068.867
+174  TPM2+F+R2     2584.447     144 5456.894     5576.894     6061.767
+185  K3Pu+F+G4     2588.211     143 5462.423     5580.429     6063.096
+186  K3Pu+F+I+G4   2587.991     144 5463.983     5583.983     6068.856
+187  K3Pu+F+R2     2584.487     144 5456.973     5576.973     6061.847
+198  K3P+G4        2592.626     140 5465.252     5577.411     6053.323
+199  K3P+I+G4      2592.396     141 5466.791     5580.877     6059.063
+200  K3P+R2        2588.642     141 5459.284     5573.369     6051.555
+211  TN+F+G4       2581.706     143 5449.413     5567.418     6050.085
+212  TN+F+I+G4     2581.772     144 5451.543     5571.543     6056.417
+213  TN+F+R2       2578.677     144 5445.354     5565.354     6050.228
+224  TNe+G4        2584.568     140 5449.137     5561.296     6037.208
+225  TNe+I+G4      2584.711     141 5451.421     5565.507     6043.693
+226  TNe+R2        2581.327     141 5444.655     5558.740     6036.927
+237  HKY+F+G4      2588.225     142 5460.451     5576.485     6056.923
+238  HKY+F+I+G4    2588.006     143 5462.011     5580.017     6062.684
+239  HKY+F+R2      2584.470     143 5454.941     5572.946     6055.613
+250  K2P+G4        2592.643     139 5463.285     5573.540     6047.156
+251  K2P+I+G4      2592.412     140 5464.824     5576.983     6052.895
+252  K2P+R2        2588.687     140 5457.375     5569.534     6045.446
+263  F81+F+G4      2673.006     141 5628.011     5742.097     6220.283
+264  F81+F+I+G4    2672.798     142 5629.595     5745.630     6226.068
+265  F81+F+R2      2669.317     142 5622.634     5738.669     6219.107
+276  JC+G4         2677.413     138 5630.826     5739.199     6210.496
+277  JC+I+G4       2677.234     139 5632.469     5742.724     6216.339
+278  JC+R2         2673.716     139 5625.431     5735.686     6209.302
+Akaike Information Criterion:           TNe+R2
+Corrected Akaike Information Criterion: TNe+R2
+Bayesian Information Criterion:         TNe+R2
+Best-fit model: TNe+R2 chosen according to BIC
+
+All model information printed to results/trees/ITS.model.gz
+CPU time for ModelFinder: 86.994 seconds (0h:1m:26s)
+Wall-clock time for ModelFinder: 48.162 seconds (0h:0m:48s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -2581.327
+Optimal log-likelihood: -2581.312
+Rate parameters:  A-C: 1.00000  A-G: 3.19115  A-T: 1.00000  C-G: 1.00000  C-T: 6.21676  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Site proportion and rates:  (0.818,0.420) (0.182,3.605)
+Parameters optimization took 1 rounds (0.007 sec)
+Computing ML distances based on estimated model parameters... 0.013 sec
+Computing BIONJ tree...
+0.002 seconds
+Log-likelihood of BIONJ tree: -2581.061
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.205 second
+Computing log-likelihood of 98 initial trees ... 0.143 seconds
+Current best score: -2572.166
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -2571.612
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 5: -2567.602
+Iteration 10 / LogL: -2577.221 / Time: 0h:0m:0s
+Iteration 20 / LogL: -2577.277 / Time: 0h:0m:1s
+Finish initializing candidate tree set (20)
+Current best tree score: -2567.602 / CPU time: 1.171
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -2568.842 / Time: 0h:0m:1s (0h:0m:4s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 36: -2566.649
+Iteration 40 / LogL: -2567.611 / Time: 0h:0m:2s (0h:0m:5s left)
+Iteration 50 / LogL: -2567.636 / Time: 0h:0m:2s (0h:0m:4s left)
+Log-likelihood cutoff on original alignment: -2600.332
+Iteration 60 / LogL: -2568.823 / Time: 0h:0m:3s (0h:0m:4s left)
+Iteration 70 / LogL: -2586.722 / Time: 0h:0m:4s (0h:0m:3s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 73: -2566.319
+BETTER TREE FOUND at iteration 79: -2566.318
+Iteration 80 / LogL: -2578.767 / Time: 0h:0m:4s (0h:0m:5s left)
+BETTER TREE FOUND at iteration 83: -2566.309
+BETTER TREE FOUND at iteration 85: -2566.308
+Iteration 90 / LogL: -2570.784 / Time: 0h:0m:5s (0h:0m:5s left)
+BETTER TREE FOUND at iteration 96: -2566.308
+Iteration 100 / LogL: -2571.025 / Time: 0h:0m:5s (0h:0m:5s left)
+Log-likelihood cutoff on original alignment: -2597.409
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.986
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 110 / LogL: -2566.319 / Time: 0h:0m:6s (0h:0m:5s left)
+Iteration 120 / LogL: -2566.310 / Time: 0h:0m:6s (0h:0m:4s left)
+Iteration 130 / LogL: -2572.696 / Time: 0h:0m:7s (0h:0m:3s left)
+Iteration 140 / LogL: -2566.321 / Time: 0h:0m:7s (0h:0m:3s left)
+BETTER TREE FOUND at iteration 142: -2566.308
+Iteration 150 / LogL: -2568.466 / Time: 0h:0m:8s (0h:0m:5s left)
+Log-likelihood cutoff on original alignment: -2597.409
+Iteration 160 / LogL: -2566.311 / Time: 0h:0m:9s (0h:0m:4s left)
+Iteration 170 / LogL: -2566.322 / Time: 0h:0m:9s (0h:0m:4s left)
+Iteration 180 / LogL: -2566.308 / Time: 0h:0m:10s (0h:0m:3s left)
+Iteration 190 / LogL: -2566.308 / Time: 0h:0m:10s (0h:0m:2s left)
+Iteration 200 / LogL: -2566.310 / Time: 0h:0m:11s (0h:0m:2s left)
+Log-likelihood cutoff on original alignment: -2597.409
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.996
+Iteration 210 / LogL: -2566.308 / Time: 0h:0m:11s (0h:0m:5s left)
+Iteration 220 / LogL: -2571.106 / Time: 0h:0m:12s (0h:0m:4s left)
+Iteration 230 / LogL: -2566.322 / Time: 0h:0m:13s (0h:0m:4s left)
+Iteration 240 / LogL: -2566.309 / Time: 0h:0m:13s (0h:0m:3s left)
+TREE SEARCH COMPLETED AFTER 243 ITERATIONS / Time: 0h:0m:13s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2566.308
+Optimal log-likelihood: -2566.301
+Rate parameters:  A-C: 1.00000  A-G: 3.45378  A-T: 1.00000  C-G: 1.00000  C-T: 6.85352  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Site proportion and rates:  (0.813,0.411) (0.187,3.556)
+Parameters optimization took 1 rounds (0.008 sec)
+BEST SCORE FOUND : -2566.301
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.213 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/trees/ITS.splits.nex
+Total tree length: 0.745
+
+Total number of iterations: 243
+CPU time used for tree search: 26.368 sec (0h:0m:26s)
+Wall-clock time used for tree search: 13.782 sec (0h:0m:13s)
+Total CPU time used: 26.981 sec (0h:0m:26s)
+Total wall-clock time used: 14.133 sec (0h:0m:14s)
+
+Computing bootstrap consensus tree...
+Reading input file results/trees/ITS.splits.nex...
+70 taxa and 1056 splits.
+Consensus tree written to results/trees/ITS.contree
+Reading input trees file results/trees/ITS.contree
+Log-likelihood of consensus tree: -2566.702
+
+Analysis results written to: 
+  IQ-TREE report:                results/trees/ITS.iqtree
+  Maximum-likelihood tree:       results/trees/ITS.treefile
+  Likelihood distances:          results/trees/ITS.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/trees/ITS.splits.nex
+  Consensus tree:                results/trees/ITS.contree
+  Screen log file:               results/trees/ITS.log
+
+Date and Time: Sun Dec 13 16:39:28 2026
