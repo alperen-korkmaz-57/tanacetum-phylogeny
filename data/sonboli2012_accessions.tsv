@@ -1,0 +1,71 @@
+sample_id	species	ncbi_organism	voucher	its_a	its_b	trnH_psbA	role	note
+Tanacetopsis_eriobasis	Tanacetopsis eriobasis	Tanacetopsis eriobasis	Oberprieler et al. (2007)	AM774427		AB683372	outgroup	2023 makalesindeki dış grup
+Sclerorhachis_platyrhachis	Sclerorhachis platyrhachis	Sclerorhachis platyrachis	Oberprieler et al. (2007)	AM774426		AB683371	outgroup	2023 makalesindeki dış grup
+T_abrotanifolium_68865	Tanacetum abrotanifolium	Tanacetum abrotanifolium	Iran, Assadi et Olfat 68865 (TARI)	AB683260		AB683373	ingroup	
+T_abrotanifolium_O2004b	Tanacetum abrotanifolium	Tanacetum abrotanifolium	Oberprieler (2004b)	AJ864582	AJ864602	AB683374	ingroup	
+T_achilleifolium	Tanacetum achilleifolium	Tanacetum achilleifolium	Kazakhstan, Karis 609 (S)	AB683261	AB683262	AB683375	ingroup	
+T_alyssifolium	Tanacetum alyssifolium	Tanacetum alyssifolium	Turkey, Nydegger 46409 (MSB)	AB683263	AB683264	AB683376	ingroup	
+T_argenteum_canum	Tanacetum argenteum subsp. canum	Tanacetum argenteum subsp. canum	Turkey, Nydegger 46856 (B)	AB683265		AB683377	ingroup	
+T_argenteum_flabellifolium	Tanacetum argenteum subsp. flabellifolium	Tanacetum argenteum subsp. flabellifolium	Celik 1976 (HUB)	AB683266		AB683378	ingroup	
+T_armenum	Tanacetum armenum	Tanacetum armenum	Turkey, Bozakman et Fitz 826 (W, 1972-03416)	AB683267		AB683379	ingroup	
+T_aucherianum	Tanacetum aucherianum	Tanacetum aucherianum	Turkey, (HUB)	AB683268		AB683380	ingroup	
+T_bachtiaricum	Tanacetum bachtiaricum	Tanacetum bachtiaricum	Iran, Sonboli et al. 1174 (MPH)	AB683269		AB683381	ingroup	
+T_balsamita_1126	Tanacetum balsamita	Tanacetum balsamita	Iran, Sonboli et al. 1126 (MPH)	AB683270		AB683382	ingroup	
+T_balsamita_O2004b	Tanacetum balsamita	Tanacetum balsamita	Oberprieler (2004b)	AJ864583	AJ864603	AB683383	ingroup	
+T_bamianicum	Tanacetum bamianicum	Tanacetum bamianicum	Afghanistan, Rechinger 18238 (B)	AB683271		AB683384	ingroup	
+T_bipinnatum	Tanacetum bipinnatum	Tanacetum bipinnatum	Alaska, Viereck 7431 (S)	AB683272	AB683273	AB683385	ingroup	
+T_budjnurdense	Tanacetum budjnurdense	Tanacetum budjnurdense	Iran, Memariani 38119 (FUMH)	AB683274		AB683386	ingroup	
+T_chiliophyllum_chiliophyllum	Tanacetum chiliophyllum var. chiliophyllum	Tanacetum chiliophyllum var. chiliophyllum	Iran, Sonboli et al. 1124 (MPH)	AB683275		AB683387	ingroup	
+T_chiliophyllum_O2004b	Tanacetum chiliophyllum	Tanacetum chiliophyllum	Oberprieler (2004b)	AJ864585	AJ864605	AB683388	ingroup	
+T_chiliophyllum_oligocephalum	Tanacetum chiliophyllum var. oligocephalum	Tanacetum chiliophyllum var. oligocephalum	Iran, Sonboli et al. 1216 (MPH)	AB683276		AB683389	ingroup	
+T_cinerariifolium	Tanacetum cinerariifolium	Tanacetum cinerariifolium	Iran, Sonboli 990 (MPH)	AB683277		AB683390	ingroup	
+T_coccineum	Tanacetum coccineum	Tanacetum coccineum	Sonboli and Oberprieler (2010)	FN823081		AB683391	ingroup	
+T_corymbosum	Tanacetum corymbosum	Tanacetum corymbosum	Oberprieler and Vogt (2000)	AJ296414	AJ296449	AB683392	ingroup	PDF'te AJ3296414/AJ3296449 yazıyor (dizgi hatası); NCBI'da AJ296414/AJ296449 olarak doğrulandı
+T_demetrii	Tanacetum demetrii	Tanacetum demetrii	Georgia, Merello et al. s.n. (W, 2001-10597)	AB683278		AB683393	ingroup	
+T_densum	Tanacetum densum	Tanacetum densum	HB Jena, Oberprieler 9765	AB683279	AB683280	AB683394	ingroup	
+T_dumosum	Tanacetum dumosum	Tanacetum dumosum	Iran, Sonboli et al. 1168 (MPH)	AB683281		AB683395	ingroup	
+T_elbursense	Tanacetum elbursense	Tanacetum elbursense	Iran, Sonboli et al. 1109 (MPH)	AB683282		AB683396	ingroup	
+T_ferulaceum	Tanacetum ferulaceum	Gonospermum ferulaceum	Canary Islands, Hulten s.n. (S)	AB683283	AB683284	AB683397	ingroup	NCBI bugün Gonospermum ferulaceum adını kullanıyor
+T_germanicopolitanum	Tanacetum germanicopolitanum	Tanacetum germanicopolitanum	Turkey, Bornmuller 14254 (S)	AB683285		AB683398	ingroup	
+T_griffithii	Tanacetum griffithii	Tanacetum griffithii	Afghanistan, Rechinger 37485 (B)	AB683286		AB683399	ingroup	
+T_haradjanii	Tanacetum haradjanii	Tanacetum haradjanii	Turkey, Davis 16366 (M)	AB683287		AB683400	ingroup	
+T_haussknechtii	Tanacetum haussknechtii	Tanacetum haussknechtii	Turkey, Dzudogru 1193 (HUB)	AB683288		AB683401	ingroup	
+T_hololeucum	Tanacetum hololeucum	Tanacetum hololeucum	Iran, Rechinger 6472 (S)	AB683289		AB683402	ingroup	
+T_joharchii	Tanacetum joharchii	Tanacetum joharchii	Sonboli et al. (2010)	AB523746		AB683403	ingroup	
+T_khorassanicum	Tanacetum khorassanicum	Tanacetum khorassanicum	Iran, Rechinger 4937 (S)	AB683290		AB683404	ingroup	
+T_kotschyi_S2010	Tanacetum kotschyi	Tanacetum kotschyi	Sonboli et al. (2010)	AB523748		AB683405	ingroup	
+T_kotschyi_42053	Tanacetum kotschyi	Tanacetum kotschyi	Gemeinholzer et al. (2006) / Iran, Rechinger 42053 (B)	AJ880352	AB683292	AB683406	ingroup	ITS1 başka bir çalışmadan (Gemeinholzer 2006): ITS1 ve ITS2 farklı bireylerden olabilir
+T_leptophyllum	Tanacetum leptophyllum	Tanacetum leptophyllum	Caucasus, Becker s.n. (S)	AB683293	AB683294	AB683407	ingroup	
+T_microphyllum	Tanacetum microphyllum	Vogtia microphylla	Gemeinholzer et al. (2006) / Spain, Castroviejo 9855 (B)	AJ880331	AB683296	AB683408	control	Makalede Vogtia cinsine taşındı; ayrı düşmesi beklenir. ITS1 başka çalışmadan
+T_millefolium	Tanacetum millefolium	Tanacetum millefolium	Bulgaria, Emanuelsson 3014 (S)	AB683297	AB683298	AB683409	ingroup	
+T_mucroniferum	Tanacetum mucroniferum	Tanacetum mucroniferum	Turkey, Davis et Hedge 31785 (M)	AB683299	AB683300	AB683410	ingroup	
+T_nitens	Tanacetum nitens	Tanacetum nitens	Turkey, Mucen 183 (W, 1977-16564)	AB683301		AB683411	ingroup	
+T_paleaceum	Tanacetum paleaceum	Xylanthemum paleaceum	Afghanistan, Freitag 5828 (B)	AB683302		AB683412	ingroup	NCBI bugün Xylanthemum paleaceum adını kullanıyor
+T_partheniifolium	Tanacetum partheniifolium	Tanacetum partheniifolium	Iran, Sonboli et al. 1127 (MPH)	AB683303		AB683413	ingroup	
+T_parthenium_O2004b	Tanacetum parthenium	Tanacetum parthenium	Oberprieler (2004b)	AJ864587	AJ864607	AB683414	ingroup	
+T_parthenium_S2010	Tanacetum parthenium	Tanacetum parthenium	Sonboli and Oberprieler (2010)	FN823080		AB683415	ingroup	
+T_pinnatum_1118	Tanacetum pinnatum	Tanacetum pinnatum	Iran, Sonboli et al. 1118 (MPH)	AB683304		AB683416	ingroup	
+T_pinnatum_O2004b	Tanacetum pinnatum	Tanacetum pinnatum	Oberprieler (2004b)	AJ864588	AJ864608	AB683417	ingroup	
+T_polycephalum_argyrophyllum	Tanacetum polycephalum subsp. argyrophyllum	Tanacetum polycephalum subsp. argyrophyllum	Iran, Sonboli et al. 1125 (MPH)	AB683305		AB683418	ingroup	
+T_polycephalum_duderanum	Tanacetum polycephalum subsp. duderanum	Tanacetum polycephalum subsp. duderanum	Iran, Rechinger 56842 (S)	AB683306	AB683307	AB683419	ingroup	
+T_polycephalum_farsicum	Tanacetum polycephalum subsp. farsicum	Tanacetum polycephalum subsp. farsicum	Iran, Sonboli et al. 1167 (MPH)	AB683308		AB683420	ingroup	
+T_porphyrostephanum	Tanacetum porphyrostephanum	Tanacetum porphyrostephanum	Sonboli et al. (2010)	AB523751		AB683421	ingroup	
+T_poteriifolium	Tanacetum poteriifolium	Tanacetum poteriifolium	Syria, Wall 543c (S)	AB683309	AB683310	AB683422	ingroup	
+T_pseudachillea	Tanacetum pseudachillea	Tanacetum pseudachillea	Uzbekistan, Baranov et Schmidt 6734 (S)	AB683311	AB683312	AB683423	ingroup	
+T_punctatum_O2004b	Tanacetum punctatum	Tanacetum punctatum	Oberprieler (2004b)	AJ864589	AJ864609	AB683424	ingroup	
+T_punctatum_49833	Tanacetum punctatum	Tanacetum punctatum	Iran, Termeh et Moussavi 49833 (IRAN)	AB683313		AB683425	ingroup	
+T_roseum	Tanacetum roseum	Tanacetum roseum	Georgia, Klackenberg 820629-2 (S)	AB683314	AB683315	AB683426	ingroup	
+T_salsugineum	Tanacetum salsugineum	Tanacetum salsugineum	Iran, Mozaffarian s.n. (TARI)	AB683316		AB683427	ingroup	
+T_santolina	Tanacetum santolina	Tanacetum santolina	Kazakhstan, Androssov 3269a (S)	AB683317	AB683318	AB683428	ingroup	
+T_sclerophyllum	Tanacetum sclerophyllum	Tanacetum sclerophyllum	Russia, Gross 32700 (S)	AB683319	AB683320	AB683429	ingroup	
+T_siculum	Tanacetum siculum	Tanacetum siculum	Italy, Oberprieler 10349	AB683321	AB683322	AB683430	ingroup	
+T_sonbolii	Tanacetum sonbolii	Tanacetum sonbolii	Iran, Sonboli et al. 998 (MPH)	AB683323		AB683431	ingroup	
+T_tabrisianum	Tanacetum tabrisianum	Tanacetum tabrisianum	Iran, Sonboli 1122 (MPH)	AB683324		AB683432	ingroup	
+T_tatsienense	Tanacetum tatsienense	Tanacetum tatsienense	China, Smith 10842 (S)	AB683325	AB683326	AB683433	control	Makalede Artemisiinae içine düştü, ITS2'de 19 bp delesyon yok; kontrol taksonu; ITS2 223 bp, diğerleri ~203 bp: 19 bp delesyonun yokluğu uzunlukta bile görünüyor
+T_tenuisectum	Tanacetum tenuisectum	Chrysanthemum tenuisectum	Sonboli et al. (2010)	AB523747		AB683434	ingroup	NCBI bugün Chrysanthemum tenuisectum adını kullanıyor; makale sonrası bir yeniden sınıflandırma, ağaçta yerine dikkat
+T_turcomanicum	Tanacetum turcomanicum	Tanacetum turcomanicum	Iran, Faghihnia et Zangooei 20867 (FUMH)	AB683327		AB683435	ingroup	
+T_uniflorum	Tanacetum uniflorum	Tanacetum uniflorum	Iran, Rechinger 41696 (S)	AB683328	AB683329	AB683436	ingroup	
+T_vahlii	Tanacetum vahlii	Tanacetum vahlii	Spain, Zubizarreta 12287 (B)	AB683330	AB683331	AB683437	ingroup	
+T_vulgare	Tanacetum vulgare	Tanacetum vulgare	Germany, Oberprieler 9770	AB683332	AB683333	AB683438	ingroup	
+T_walteri	Tanacetum walteri	Tanacetum walteri	Iran, Rechinger 53283 (S)	AB683334	AB683335	AB683439	ingroup	
+T_zahlbruckneri	Tanacetum zahlbruckneri	Tanacetum zahlbruckneri	Iran, Alizadeh et al. 602 (MPH)	AB683336		AB683440	ingroup	
