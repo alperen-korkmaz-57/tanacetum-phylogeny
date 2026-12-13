@@ -8,3 +8,4 @@ results/trees/*.uniqueseq.phy
 results/trees/*.model.gz
 results/trees/*.splits.nex
 results/trees/*.contree
+*:Zone.Identifier
