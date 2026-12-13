@@ -146,34 +146,35 @@ def pretty(name):
 
 
 def draw_tanglegram(tree_left, tree_right, highlight, out_path):
-    fig, ax = plt.subplots(figsize=(7.2, 12.5))
-    left_y = draw_tree(ax, tree_left, x0=0.0, width=1.3)
-    right_y = draw_tree(ax, tree_right, x0=8.7, width=1.3, mirror=True)
+    fig, ax = plt.subplots(figsize=(8.5, 8.8))
+    left_y = draw_tree(ax, tree_left, x0=0.0, width=1.0)
+    right_y = draw_tree(ax, tree_right, x0=9.0, width=1.0, mirror=True)
 
     for name, yl in left_y.items():
         yr = right_y[name]
         is_hit = name in highlight
         color = CONFLICT_COLOR if is_hit else "black"
         weight = "bold" if is_hit else "normal"
-        ax.text(1.4, yl, pretty(name), va="center", ha="left", fontsize=7,
+        ax.text(1.08, yl, pretty(name), va="center", ha="left", fontsize=6.5,
                 style="italic", color=color, weight=weight)
-        ax.text(8.6, yr, pretty(name), va="center", ha="right", fontsize=7,
+        ax.text(8.92, yr, pretty(name), va="center", ha="right", fontsize=6.5,
                 style="italic", color=color, weight=weight)
-        ax.plot([4.3, 5.7], [yl, yr],
+        ax.plot([3.45, 6.55], [yl, yr],
                 color=CONFLICT_COLOR if is_hit else LINE_COLOR,
-                lw=1.6 if is_hit else 0.6, zorder=3 if is_hit else 1)
+                lw=1.6 if is_hit else 0.5, zorder=3 if is_hit else 1)
 
-    ax.text(0.0, -2.2, "ITS (nuclear)", fontsize=9, ha="left")
-    ax.text(10.0, -2.2, "trnH-psbA (plastid)", fontsize=9, ha="right")
-    ax.set_xlim(-0.1, 10.1)
-    ax.set_ylim(len(left_y) + 1.6, -3.2)
-    ax.axis("off")
-    ax.text(5.0, len(left_y) + 0.3, "red: taxon placed in conflicting "
-            "well-supported clades", fontsize=8, ha="center", va="top",
+    ax.text(0.0, -1.6, "ITS (nuclear)", fontsize=8, ha="left", weight="bold")
+    ax.text(10.0, -1.6, "trnH-psbA (plastid)", fontsize=8, ha="right",
+            weight="bold")
+    ax.text(5.0, len(left_y) + 0.4, "red: taxon placed in conflicting "
+            "well-supported clades", fontsize=7, ha="center", va="top",
             color=CONFLICT_COLOR)
+    ax.set_xlim(-0.05, 10.05)
+    ax.set_ylim(len(left_y) + 1.8, -2.4)
+    ax.axis("off")
     ax.set_title("Only two well-supported placements differ between "
                  "the nuclear and plastid trees", fontsize=9, loc="left")
-    fig.savefig(out_path, dpi=400, bbox_inches="tight")
+    fig.savefig(out_path, dpi=300, bbox_inches="tight")
     return fig
 
 
