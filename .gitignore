@@ -1,0 +1,10 @@
+data/raw/
+
+# IQ-TREE intermediate files
+results/trees/*.ckp.gz
+results/trees/*.bionj
+results/trees/*.mldist
+results/trees/*.uniqueseq.phy
+results/trees/*.model.gz
+results/trees/*.splits.nex
+results/trees/*.contree

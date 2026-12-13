@@ -1,0 +1,12 @@
+name: phylo
+channels:
+  - conda-forge
+dependencies:
+  - iqtree
+  - matplotlib
+  - trimal
+  - mafft
+  - pandas
+  - python=3.11
+  - biopython
+prefix: /home/alperen/miniforge3/envs/phylo
